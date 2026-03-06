@@ -1,0 +1,25 @@
+# Build binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+server
+
+# Go build folder
+bin/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git folders
+.git/
